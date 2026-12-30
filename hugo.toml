@@ -1,0 +1,64 @@
+baseURL = "https://jonathansong.github.io/"
+locale = "en-US"
+title = "Jonathan Song"
+theme = "PaperMod"
+enableRobotsTXT = true
+
+[pagination]
+  pagerSize = 10
+
+[params]
+  env = "production"
+  description = "Compilers, hardware/software co-design and LLM inference on FPGAs."
+  author = "Jonathan Song"
+  defaultTheme = "auto"
+  ShowReadingTime = true
+  ShowPostNavLinks = true
+  ShowCodeCopyButtons = true
+  ShowToc = true
+  TocOpen = false
+  ShowBreadCrumbs = true
+
+  [params.homeInfoParams]
+    Title = "Jonathan Song"
+    Content = """
+Compiler engineer. I build [Torch2RISCV-accelerator](https://github.com/jonathansong/Torch2RISCV-accelerator):
+an IREE/MLIR compiler backend and a custom accelerator that run Hugging Face LLMs on an AMD KV260 FPGA.
+I write here about compilers, hardware/software co-design and LLM inference.
+"""
+
+  [[params.socialIcons]]
+    name = "github"
+    url = "https://github.com/jonathansong"
+
+  # Uncomment and fill in when ready:
+  # [[params.socialIcons]]
+  #   name = "linkedin"
+  #   url = "https://www.linkedin.com/in/YOUR-PROFILE/"
+
+[menu]
+  [[menu.main]]
+    name = "Posts"
+    url = "/posts/"
+    weight = 10
+  [[menu.main]]
+    name = "About"
+    url = "/about/"
+    weight = 20
+  [[menu.main]]
+    name = "Project"
+    url = "https://github.com/jonathansong/Torch2RISCV-accelerator"
+    weight = 30
+
+[markup]
+  [markup.goldmark.renderer]
+    unsafe = false
+  [markup.goldmark.extensions.passthrough]
+    enable = true
+    [markup.goldmark.extensions.passthrough.delimiters]
+      block = [["\\[", "\\]"], ["$$", "$$"]]
+      inline = [["\\(", "\\)"]]
+  [markup.highlight]
+    noClasses = false
+    codeFences = true
+    guessSyntax = false
